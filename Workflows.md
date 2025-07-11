@@ -26,3 +26,17 @@ Rscript scripts/create-postwar-dataset.R
 ```
 - input: data_raw/merged-Demeter-and-IT-(books-only)-v4-2025-07-07.rds
 - output: data_raw/postwar.rds
+
+## Create regional statistics
+```bash
+Rscript scripts/region.R
+```
+- input: data_raw/postwar.rds
+- outputs: 
+  - data_raw/postwar-with-regions.rds
+  - data/authors-by-regions.csv
+  - data/nr-of-regions-by-authors.csv
+  - data/ratios-by-regions-<suffix>.csv
+  - data/ratios-of-soviet-block-by-regions.csv
+  - images/nr-of-authors-by-regions-in-soviet-block.png
+  - images/intersections-of-authors-in-soviet-block-regions.png
