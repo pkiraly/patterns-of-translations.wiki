@@ -45,8 +45,7 @@ Rscript scripts/region.R
 ```bash
 scripts/2024-06-conference/region-extended-v2.R
 ```
-
-input: data_raw/postwar-with-regions.rds
-output:
-- data/ratios-by-regions-`<suffix>`.csv'
-- data/author-region-pairs-`<suffix>`.csv'
+- input: data_raw/postwar-with-regions.rds
+- output:
+  - data/ratios-by-regions-`<suffix>`.csv'
+  - data/author-region-pairs-`<suffix>`.csv'
