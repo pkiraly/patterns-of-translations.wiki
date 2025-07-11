@@ -36,7 +36,7 @@ Rscript scripts/region.R
   - data_raw/postwar-with-regions.rds
   - data/authors-by-regions.csv
   - data/nr-of-regions-by-authors.csv
-  - data/ratios-by-regions-<suffix>.csv
+  - data/ratios-by-regions-`<suffix>`.csv
   - data/ratios-of-soviet-block-by-regions.csv
   - images/nr-of-authors-by-regions-in-soviet-block.png
   - images/intersections-of-authors-in-soviet-block-regions.png
