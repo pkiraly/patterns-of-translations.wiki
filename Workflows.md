@@ -20,14 +20,14 @@ scripts/csv-to-rds.R
 – input: data_raw/merged-Demeter-and-IT-(books-only)-v4-2025-07-07.tsv
 - output: data_raw/merged-Demeter-and-IT-(books-only)-v4-2025-07-07.rds
 
-## Create postwar dataset (1947-1989)
+## create postwar dataset (1947-1989)
 ```bash
 Rscript scripts/create-postwar-dataset.R
 ```
 - input: data_raw/merged-Demeter-and-IT-(books-only)-v4-2025-07-07.rds
 - output: data_raw/postwar.rds
 
-## Create regional statistics
+## create regional statistics
 ```bash
 Rscript scripts/region.R
 ```
@@ -40,3 +40,13 @@ Rscript scripts/region.R
   - data/ratios-of-soviet-block-by-regions.csv
   - images/nr-of-authors-by-regions-in-soviet-block.png
   - images/intersections-of-authors-in-soviet-block-regions.png
+
+## create ratios and authors by region
+```bash
+scripts/2024-06-conference/region-extended-v2.R
+```
+
+input: data_raw/postwar-with-regions.rds
+output:
+- data/ratios-by-regions-`<suffix>`.csv'
+- data/author-region-pairs-`<suffix>`.csv'
