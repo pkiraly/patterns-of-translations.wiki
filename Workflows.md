@@ -49,3 +49,9 @@ scripts/2024-06-conference/region-extended-v2.R
 - output:
   - data/ratios-by-regions-`<suffix>`.csv'
   - data/author-region-pairs-`<suffix>`.csv'
+
+## shiny
+input files:
+- data/regions.csv
+- data/ratios-by-regions-`<world>`.csv
+- data/author-region-pairs-`<world>`.csv
